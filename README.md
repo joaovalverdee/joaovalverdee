@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Olá, eu sou João Pedro Valverde
 
-<!--
-**joaovalverdee/joaovalverdee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor Front-End em evolução
+Focado em criar interfaces modernas, responsivas e bem estruturadas. Atualmente, dedico meu tempo a transformar designs em código limpo e funcional.
 
-Here are some ideas to get you started:
+🛠️ Tecnologias e Ferramentas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aqui estão as tecnologias que utilizo e venho aprimorando diariamente:
+
+🌐 HTML5
+🎨 CSS3 (Flexbox & Grid)
+⚡ JavaScript (em aprendizado)
+🔧 Git & GitHub
+📚 No que estou trabalhando agora?
+
+🌐 Aprimorando: Semântica HTML e layouts avançados com CSS (Flexbox/Grid)
+⚡ Explorando: A interatividade da web através do JavaScript
+📱 Foco: Responsividade total para que projetos funcionem em qualquer tela
+🧠 Lógica: Praticando algoritmos para resolver problemas de forma eficiente
+
+🚀 Meu Objetivo
+
+Me tornar um desenvolvedor Front-End profissional, contribuindo na criação de aplicações web que unam performance, acessibilidade e uma excelente experiência para o usuário.
+
+📧 E-mail: joao_valverde@outlook.com
+💼 LinkedIn: https://www.linkedin.com/in/joao-pedro-valverde-689bbb192/
